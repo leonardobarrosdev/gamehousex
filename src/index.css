@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #0c0813;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, "DejaVu Sans", sans-serif;
+  }
+}
+
+/* Premium custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08050c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b1c4b;
+  border-radius: 5px;
+  border: 2px solid #08050c;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #eb1e8f;
+}
+
+/* Animations and Utilities */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(235, 30, 143, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(235, 30, 143, 0.7);
+  }
+}
+
+.neon-border-active {
+  animation: pulseGlow 2s infinite ease-in-out;
+  border-color: #eb1e8f;
+}
