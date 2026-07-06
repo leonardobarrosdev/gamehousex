@@ -303,13 +303,13 @@ export default function App() {
           {/* Social / Contact Fast Desk Button */}
           <div className="hidden lg:flex items-center gap-4">
             <a 
-              href="https://www.instagram.com/gamehousecbb" 
+              href="https://www.instagram.com/gamehousex_" 
               target="_blank" 
               rel="noreferrer"
               className="px-4 py-2 text-xs font-semibold bg-pink-600/10 hover:bg-pink-600/20 text-pink-400 border border-pink-500/30 rounded-lg flex items-center gap-2 hover:scale-[1.02] active:scale-95 transition-all"
             >
               <Instagram className="w-4 h-4" />
-              <span>@gamehousecbb</span>
+              <span>@gamehousex</span>
             </a>
           </div>
 
@@ -361,7 +361,7 @@ export default function App() {
           <div className="mt-8 flex flex-col gap-4">
             <span className="text-xs text-gray-500 uppercase tracking-widest">Siga nossa comunidade</span>
             <a 
-              href="https://www.instagram.com/gamehousecbb" 
+              href="https://www.instagram.com/gamehousex_" 
               target="_blank" 
               rel="noreferrer"
               className="py-3 px-4 bg-pink-600 font-semibold text-white rounded-xl flex items-center justify-center gap-2"
@@ -944,18 +944,18 @@ export default function App() {
                       Acompanhe novos lançamentos no Instagram.
                     </h2>
                     <p className="text-white/80 text-sm sm:text-base leading-relaxed">
-                      Siga <strong className="text-pink-100">@gamehousecbb</strong> para ser o primeiro a saber das novidades, tutoriais de destravamento e dicas exclusivas para desenterrar seu console retrô.
+                      Siga <strong className="text-pink-100">@gamehousex</strong> para ser o primeiro a saber das novidades, tutoriais de destravamento e dicas exclusivas para desenterrar seu console retrô.
                     </p>
 
                     <div className="pt-4 flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
                       <a 
-                        href="https://www.instagram.com/gamehousecbb" 
+                        href="https://www.instagram.com/gamehousex_" 
                         target="_blank" 
                         rel="noreferrer"
                         className="px-6 py-4 bg-white text-pink-700 font-black text-sm uppercase rounded-xl inline-flex items-center justify-center gap-2 transition-all hover:scale-[1.03] active:scale-95 text-center shadow-lg cursor-pointer"
                       >
                         <Instagram className="w-5 h-5 text-pink-600" />
-                        <span>Siga @gamehousecbb</span>
+                        <span>Siga @gamehousex</span>
                       </a>
                     </div>
                   </div>
@@ -1782,8 +1782,8 @@ export default function App() {
                       </div>
                       <div>
                         <strong className="text-white block">Instagram Oficial</strong>
-                        <span className="text-xs text-gray-400">@gamehousecbb</span>
-                        <a href="https://www.instagram.com/gamehousecbb" className="text-xs text-pink-500 font-bold block mt-1 hover:underline">Siga nossa página →</a>
+                        <span className="text-xs text-gray-400">@gamehousex</span>
+                        <a href="https://www.instagram.com/gamehousex_" className="text-xs text-pink-500 font-bold block mt-1 hover:underline">Siga nossa página →</a>
                       </div>
                     </div>
 
@@ -1851,7 +1851,7 @@ export default function App() {
 
             <div className="flex items-center gap-2 pt-2 text-pink-400 hover:text-pink-300 font-bold text-xs">
               <Instagram className="w-4 h-4 text-pink-500" />
-              <a href="https://www.instagram.com/gamehousecbb" className="hover:underline">@gamehousecbb</a>
+              <a href="https://www.instagram.com/gamehousex_" className="hover:underline">@gamehousex</a>
             </div>
           </div>
 

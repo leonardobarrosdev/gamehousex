@@ -2,23 +2,23 @@ import { GameOrApp } from './types';
 
 export const GAMES_DATA: GameOrApp[] = [
   {
-    id: 'g-alan-wake',
+    id: 'g-pes-brazucas-2026',
     type: 'game',
-    name: 'Alan Wake',
+    name: 'PES BRAZUCAS',
     platform: 'Xbox 360',
-    genre: 'Psychological Thriller, Action',
-    size: '6.8 GB',
+    genre: 'Sport',
+    size: '3.97 GB',
     format: 'ISO',
-    releaseYear: 2010,
-    developer: 'Remedy Entertainment',
+    releaseYear: 2026,
+    developer: 'Brazucas',
     rating: 4.7,
     downloads: '143K',
-    coverUrl: 'https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=400&auto=format&fit=crop&q=80',
-    description: 'A psychological action thriller. Alan Wake, a bestselling novelist, tries to uncover the mystery behind his wife\'s disappearance during a vacation in a small fictional Pacific Northwest town, all while experiencing events from his latest book which he cannot remember writing.',
+    coverUrl: 'https://i.pinimg.com/1200x/c0/33/0d/c0330dda7bab82caac6d56d8d627d4f8.jpg',
+    description: 'New statius, nerration, improved players aparence and realistic controller.',
     downloadMirrors: [
-      { name: 'MediaFire', url: 'https://www.mediafire.com/file/alan_wake_x360_iso/file', speed: '12 MB/s', availability: '100%' },
-      { name: 'Mega', url: 'https://mega.nz/file/alan_wake_x360_iso', speed: '18 MB/s', availability: '99%' },
-      { name: 'Google Drive', url: 'https://drive.google.com/open?id=alan_wake_x360_iso', speed: '25 MB/s', availability: '99%' }
+      { name: 'MediaFire', url: 'https://www.mediafire.com/file/crv8hmxd3abfgua/BRAZUKAS+2026.rar/file', speed: '12 MB/s', availability: '100%' },
+      { name: 'Mega', url: '#', speed: '18 MB/s', availability: '99%' },
+      { name: 'Google Drive', url: '#', speed: '25 MB/s', availability: '99%' }
     ]
   },
   {
