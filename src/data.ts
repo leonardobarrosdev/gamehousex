@@ -22,22 +22,23 @@ export const GAMES_DATA: GameOrApp[] = [
     ]
   },
   {
-    id: 'g-ape-escape-2',
+    id: 'g-pes-brazucas-2026',
     type: 'game',
-    name: 'Ape Escape 2',
+    name: 'FIFA 26',
     platform: 'PS2',
-    genre: 'Platformer, Action-Adventure',
-    size: '1.2 GB',
+    genre: 'Sport',
+    size: '1.46 GB',
     format: 'ISO',
-    releaseYear: 2002,
-    developer: 'Sony Computer Entertainment',
-    rating: 4.5,
-    downloads: '88K',
-    coverUrl: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&auto=format&fit=crop&q=80',
-    description: 'Players must catch mischievous apes that have stolen hyper-intelligent monkey helmets. Armed with monkey nets, stun clubs, and other creative gadgets, traverse colorful lands to secure the runaway apes!',
+    releaseYear: 2026,
+    developer: 'EA Sports',
+    rating: 4.7,
+    downloads: '102',
+    coverUrl: 'https://i.pinimg.com/736x/d8/f7/fe/d8f7feee6ff6fa8c11b5b0873938d7f5.jpg',
+    description: 'New statius, nerration, improved players aparence and realistic controller.',
     downloadMirrors: [
-      { name: 'MediaFire', url: 'https://www.mediafire.com/file/ape_escape_2_ps2_iso/file', speed: '14 MB/s', availability: '100%' },
-      { name: 'Mega', url: 'https://mega.nz/file/ape_escape_2_ps2_iso', speed: '16 MB/s', availability: '98%' }
+      { name: 'MediaFire', url: 'https://www.mediafire.com/file/40pdouyy1wff6wj/FIFA26.rar/file', speed: '12 MB/s', availability: '100%' },
+      { name: 'Mega', url: '#', speed: '18 MB/s', availability: '0%' },
+      { name: 'Google Drive', url: '#', speed: '25 MB/s', availability: '0%' }
     ]
   },
   {
